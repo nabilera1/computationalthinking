@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>비버랑 컴퓨팅 사고력</title>
+  <meta name="description" content="이산 수학과 컴퓨팅 사고력을 기르는 문제 모음. 정답 확인, 해설, 파이썬 풀이 코드 제공.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦫</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#/" class="logo">🦫 비버랑 컴퓨팅 사고력</a>
+    <p class="tagline">이야기 속 문제를 풀며 알고리즘·자료 구조·논리를 익혀요</p>
+  </header>
+
+  <main id="app">
+    <section id="list-view">
+      <div class="filters" aria-label="문제 거르기">
+        <div class="filter-group">
+          <span class="filter-label">유형</span>
+          <div id="type-filters" class="chips"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">난이도</span>
+          <div id="diff-filters" class="chips"></div>
+        </div>
+      </div>
+      <p id="summary" class="summary"></p>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <section id="detail-view" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>모든 문제는 이 사이트를 위해 새로 만든 창작 문제입니다. 파이썬 코드는 브라우저에서 바로 실행할 수 있어요(Pyodide).</p>
+    <p>이 사이트는 비버챌린지(Bebras)에서 영감을 받은 개인 학습 사이트이며, 비버챌린지 운영 기관과는 관련이 없습니다.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
