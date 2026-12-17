@@ -125,10 +125,11 @@
     const figure = p.image ? el("div", { class: "figure" }) : null;
     if (figure) figure.innerHTML = p.image; // 저장소 안의 신뢰된 SVG
 
-    const choiceBox = el("fieldset", { class: "choices" });
+    const choiceBox = el("fieldset", { class: "choices", "aria-label": "보기" });
+    let revealed = false;
     p.choices.forEach((c, i) => {
       const input = el("input", { type: "radio", name: "choice", value: String(i) });
-      input.addEventListener("change", () => { submit.disabled = false; });
+      input.addEventListener("change", () => { submit.disabled = revealed; });
       choiceBox.append(el("label", { class: "choice" },
         input, el("span", { class: "num", text: CIRCLED[i] || `${i + 1}.` }), el("span", { text: c })));
     });
@@ -168,6 +169,8 @@
 
     const reveal = el("button", { class: "btn secondary", type: "button", text: "정답 보기" });
     reveal.addEventListener("click", () => {
+      revealed = true;
+      submit.disabled = true; // 정답을 본 뒤에는 '맞힘'으로 기록하지 않음
       choiceBox.querySelectorAll(".choice")[p.answer].classList.add("correct");
       result.hidden = false;
       result.className = "result ok";
@@ -249,14 +252,15 @@
     const lines = [];
     py.setStdout({ batched: s => lines.push(s) });
     py.setStderr({ batched: s => lines.push(s) });
+    // 문제마다 새 이름 공간에서 실행
+    const ns = py.globals.get("dict")();
     try {
-      // 문제마다 새 이름 공간에서 실행
-      const ns = py.globals.get("dict")();
       await py.runPythonAsync(code, { globals: ns });
-      ns.destroy();
     } catch (e) {
       lines.push(String(e.message || e));
       throw new Error(lines.join("\n"));
+    } finally {
+      ns.destroy();
     }
     return lines.join("\n") || "(출력 없음)";
   }

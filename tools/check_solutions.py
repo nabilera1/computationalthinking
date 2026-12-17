@@ -13,6 +13,11 @@ REQUIRED = ["id", "type", "difficulty", "grade", "title", "concept",
             "story", "question", "choices", "answer", "explanation"]
 
 
+def squash(text: str) -> str:
+    """비교할 때 공백을 무시합니다."""
+    return "".join(text.split())
+
+
 def main() -> int:
     data = json.loads((ROOT / "data" / "problems.json").read_text(encoding="utf-8"))
     meta, problems = data["meta"], data["problems"]
@@ -28,14 +33,19 @@ def main() -> int:
             assert p["type"] in meta["types"], f"알 수 없는 유형: {p['type']}"
             assert p["difficulty"] in meta["difficulties"], f"알 수 없는 난이도: {p['difficulty']}"
             assert 0 <= p["answer"] < len(p["choices"]), "answer 번호가 보기 범위를 벗어납니다"
+            correct = p["choices"][p["answer"]]
             line = "(파이썬 코드 없음)"
             if p.get("python"):
                 buf = io.StringIO()
                 with contextlib.redirect_stdout(buf):
                     exec(compile(p["python"], f"<{pid}>", "exec"), {"__name__": "__main__"})
                 out = [l for l in buf.getvalue().splitlines() if l.startswith("정답")]
-                line = out[-1] if out else "(정답 출력 없음)"
-            print(f"[OK]   {pid:4} {p['title']} — {line} / 보기 정답: {p['choices'][p['answer']]}")
+                assert out, "파이썬 코드가 '정답: ...' 줄을 출력하지 않습니다"
+                line = out[-1]
+                got = line.split(":", 1)[1]
+                assert squash(got) == squash(correct), (
+                    f"파이썬 결과({got.strip()})와 보기 정답({correct})이 다릅니다")
+            print(f"[OK]   {pid:4} {p['title']} — {line} / 보기 정답: {correct}")
         except Exception as e:  # noqa: BLE001
             failed += 1
             print(f"[FAIL] {pid:4} {e!r}")
