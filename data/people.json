@@ -1,0 +1,414 @@
+[
+  {
+    "id": "sejong",
+    "name": "세종",
+    "seal": "세종",
+    "latin": "Sejong",
+    "order": 1397,
+    "life": "1397~1450",
+    "country": "조선",
+    "role": "훈민정음을 만든 임금",
+    "about": "조선의 제4대 임금입니다. 1443년에 훈민정음 28자를 만들고 1446년에 해설서와 함께 널리 알렸습니다. 첫소리, 가운뎃소리, 끝소리를 모아 글자를 만드는 방식입니다.",
+    "link": "적은 수의 낱자를 규칙에 따라 조합해 많은 글자를 나타내는 생각을 도장 문제로 만들었습니다.",
+    "sources": [
+      {
+        "title": "한국민족문화대백과사전 한글",
+        "url": "https://encykorea.aks.ac.kr/Article/E0061508"
+      }
+    ]
+  },
+  {
+    "id": "jang-yeongsil",
+    "name": "장영실",
+    "seal": "장영실",
+    "latin": "Jang Yeong-sil",
+    "order": 1400,
+    "life": "생몰년 미상, 15세기",
+    "country": "조선",
+    "role": "스스로 시각을 알리는 자격루를 만든 과학기술자",
+    "about": "1434년에 이천, 김조 등과 함께 물시계 자격루를 만들었습니다. 둥근 바퀴 둘레에 선 열두 신 인형이 한 시씩 맡아 차례로 시각을 알렸습니다.",
+    "link": "열두 신 인형처럼 둥글게 돌아가는 차례를, 원에서 한 명씩 빠지는 놀이로 바꾸었습니다.",
+    "sources": [
+      {
+        "title": "한국민족문화대백과사전 자격루",
+        "url": "https://encykorea.aks.ac.kr/Article/E0047854"
+      }
+    ]
+  },
+  {
+    "id": "choi-seokjeong",
+    "name": "최석정",
+    "seal": "최석정",
+    "latin": "Choi Seok-jeong",
+    "order": 1646,
+    "life": "1646~1715",
+    "country": "조선",
+    "role": "방진을 연구한 문신이자 수학자",
+    "about": "영의정까지 오른 문신이면서 수학책 『구수략』을 썼습니다. 이 책의 직교라틴방진은 오일러의 연구보다 적어도 61년 앞섭니다. 2013년 과학기술인 명예의 전당에 올랐습니다.",
+    "link": "가로줄과 세로줄에 같은 수가 겹치지 않는 라틴방진을 채워 봅니다.",
+    "sources": [
+      {
+        "title": "한국민족문화대백과사전 구수략",
+        "url": "https://encykorea.aks.ac.kr/Article/E0005877"
+      },
+      {
+        "title": "최석정의 직교라틴방진 논문",
+        "url": "https://koreascience.kr/article/JAKO201302757806257.page"
+      }
+    ]
+  },
+  {
+    "id": "hong-jeongha",
+    "name": "홍정하",
+    "seal": "홍정하",
+    "latin": "Hong Jeong-ha",
+    "order": 1684,
+    "life": "1684~미상",
+    "country": "조선",
+    "role": "『구일집』을 쓴 산학자",
+    "about": "조선의 산학자로 『구일집』을 써서 방정식 풀이에 앞선 결과를 남겼습니다. 1713년에 청나라의 하국주와 수학 문제를 주고받은 이야기가 이 책에 실려 있습니다.",
+    "link": "조선의 산학자들이 셈에 쓰던 산가지로 수를 나타내고 읽는 방법을 익힙니다.",
+    "sources": [
+      {
+        "title": "한국민족문화대백과사전 홍정하",
+        "url": "https://encykorea.aks.ac.kr/Article/E0064383"
+      },
+      {
+        "title": "한국민족문화대백과사전 구일집",
+        "url": "https://encykorea.aks.ac.kr/Article/E0005994"
+      }
+    ]
+  },
+  {
+    "id": "jeong-yakjeon",
+    "name": "정약전",
+    "seal": "정약전",
+    "latin": "Jeong Yak-jeon",
+    "order": 1758,
+    "life": "1758~1816",
+    "country": "조선",
+    "role": "바다 생물을 나누어 기록한 실학자",
+    "about": "흑산도에서 바다 생물을 살펴 1814년에 『자산어보』를 썼습니다. 비늘이 있는 무리, 비늘이 없는 무리, 껍데기가 있는 무리, 그 밖의 무리로 나누어 55항목을 적었습니다.",
+    "link": "특징을 묻는 질문으로 생물을 나누는 생각을 분류 나무로 바꾸었습니다. 문제 속 나무는 새로 만든 것이며 책의 분류와는 다릅니다.",
+    "sources": [
+      {
+        "title": "한국민족문화대백과사전 자산어보",
+        "url": "https://encykorea.aks.ac.kr/Article/E0047944"
+      }
+    ]
+  },
+  {
+    "id": "kim-jeongho",
+    "name": "김정호",
+    "seal": "김정호",
+    "latin": "Kim Jeong-ho",
+    "order": 1804,
+    "life": "생몰년 미상, 19세기",
+    "country": "조선",
+    "role": "『대동여지도』를 만든 지리학자",
+    "about": "1861년에 목판으로 찍은 『대동여지도』 22첩을 만들었습니다. 길을 곧은 선으로 그리고 10리마다 점을 찍어, 지도만 보고도 거리를 짐작할 수 있게 했습니다.",
+    "link": "길에 거리를 적은 지도는 컴퓨터가 길을 찾을 때 쓰는 가중 그래프와 닮았습니다.",
+    "sources": [
+      {
+        "title": "한국민족문화대백과사전 대동여지도",
+        "url": "https://encykorea.aks.ac.kr/Article/E0014266"
+      },
+      {
+        "title": "뉴시스 기사",
+        "url": "https://www.newsis.com/view/NISX20260212_0003513504"
+      }
+    ]
+  },
+  {
+    "id": "boole",
+    "name": "조지 불",
+    "seal": "불",
+    "latin": "George Boole",
+    "order": 1815,
+    "life": "1815~1864",
+    "country": "영국",
+    "role": "논리를 식으로 계산한 수학자",
+    "about": "1854년에 『사고의 법칙』을 펴내 참과 거짓을 식으로 다루는 방법을 정리했습니다. 이 방법은 오늘날 불 대수라고 하며 디지털 회로의 바탕이 되었습니다.",
+    "link": "사람들의 말을 참과 거짓으로 바꾸어 빠짐없이 따져 봅니다.",
+    "sources": [
+      {
+        "title": "ACM 조지 불 소개",
+        "url": "https://www.acm.org/about-acm/boole-bio"
+      },
+      {
+        "title": "코크대학교 조지 불 200주년",
+        "url": "https://georgeboole200.ucc.ie/boole/legacy/engineering"
+      }
+    ]
+  },
+  {
+    "id": "lovelace",
+    "name": "에이다 러브레이스",
+    "seal": "러브레이스",
+    "latin": "Ada Lovelace",
+    "order": 1815.9,
+    "life": "1815~1852",
+    "country": "영국",
+    "role": "기계가 따를 계산 순서를 적은 수학자",
+    "about": "1843년에 찰스 배비지의 해석 기관을 설명하는 글에 긴 주석을 붙였습니다. 여기에 베르누이 수를 구하는 계산 순서를 표로 적었는데, 처음으로 출판된 컴퓨터 프로그램으로 꼽힙니다.",
+    "link": "기계가 한 단계씩 따라 하는 순서를 손으로 짚어 봅니다.",
+    "sources": [
+      {
+        "title": "옥스퍼드대학교 컴퓨터과학과",
+        "url": "https://www.cs.ox.ac.uk/people/alex.rogers/2020/01/20/bernoulli.html"
+      },
+      {
+        "title": "보들리 도서관",
+        "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/"
+      }
+    ]
+  },
+  {
+    "id": "hopper",
+    "name": "그레이스 호퍼",
+    "seal": "호퍼",
+    "latin": "Grace Hopper",
+    "order": 1906,
+    "life": "1906~1992",
+    "country": "미국",
+    "role": "컴파일러의 길을 연 컴퓨터 과학자",
+    "about": "첫 컴파일러로 꼽히는 A-0을 만들었습니다. 1947년 하버드 마크 II에서 나방을 발견해 일지에 붙인 연구팀에서 일했고, 이 일화가 널리 알려지는 데 큰 몫을 했습니다.",
+    "link": "프로그램의 오류를 벌레(버그)라고 부르는 데서 이름을 따와, 오류를 빨리 찾는 방법을 생각합니다.",
+    "sources": [
+      {
+        "title": "컴퓨터 역사 박물관 1947년",
+        "url": "https://www.computerhistory.org/timeline/1947/"
+      },
+      {
+        "title": "스미스소니언 마크 II 일지",
+        "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+      }
+    ]
+  },
+  {
+    "id": "turing",
+    "name": "앨런 튜링",
+    "seal": "튜링",
+    "latin": "Alan Turing",
+    "order": 1912,
+    "life": "1912~1954",
+    "country": "영국",
+    "role": "계산이 무엇인지 밝힌 수학자",
+    "about": "1936년 논문에서 계산하는 기계의 본보기를 내놓았고, 이것이 컴퓨터 과학의 바탕이 되었습니다. 제2차 세계 대전 때는 블레츨리 파크에서 에니그마 암호를 푸는 기계 봄브를 설계했습니다.",
+    "link": "열쇠를 모르는 암호를 규칙과 반복으로 풀어 봅니다. 문제의 암호는 에니그마보다 훨씬 단순합니다.",
+    "sources": [
+      {
+        "title": "블레츨리 파크 앨런 튜링",
+        "url": "https://bletchleypark.org.uk/wp-content/uploads/record_attachments/1800.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hamming",
+    "name": "리처드 해밍",
+    "seal": "해밍",
+    "latin": "Richard Hamming",
+    "order": 1915,
+    "life": "1915~1998",
+    "country": "미국",
+    "role": "오류를 스스로 고치는 부호를 만든 수학자",
+    "about": "벨 연구소에서 계산기가 오류로 멈추는 일을 겪은 뒤, 1950년에 오류를 찾아 고치는 부호를 발표했습니다. 1968년에 튜링상을 받았습니다.",
+    "link": "카드 몇 장을 덧붙여 어디가 잘못되었는지 알아내는 방법을 마술로 바꾸었습니다. 해밍 부호와 똑같은 방법은 아니지만 바탕이 되는 생각이 같습니다.",
+    "sources": [
+      {
+        "title": "ACM 튜링상 리처드 해밍",
+        "url": "https://amturing.acm.org/award_winners/hamming_1000652.cfm"
+      },
+      {
+        "title": "IEEE 컴퓨터 소사이어티",
+        "url": "https://history.computer.org/hamming.html"
+      }
+    ]
+  },
+  {
+    "id": "shannon",
+    "name": "클로드 섀넌",
+    "seal": "섀넌",
+    "latin": "Claude Shannon",
+    "order": 1916,
+    "life": "1916~2001",
+    "country": "미국",
+    "role": "정보의 양을 재는 이론을 세운 수학자",
+    "about": "1937년 석사 논문에서 불 대수로 전기 회로를 설계할 수 있음을 보였습니다. 1948년에는 「통신의 수학적 이론」을 발표해 정보 이론을 세웠습니다.",
+    "link": "가능한 경우가 많을수록 맞히기 어렵다는 생각을 비밀번호에 적용합니다.",
+    "sources": [
+      {
+        "title": "EBSCO 클로드 섀넌",
+        "url": "https://www.ebsco.com/research-starters/biography/claude-shannon"
+      }
+    ]
+  },
+  {
+    "id": "bellman",
+    "name": "리처드 벨먼",
+    "seal": "벨먼",
+    "latin": "Richard Bellman",
+    "order": 1920,
+    "life": "1920~1984",
+    "country": "미국",
+    "role": "동적 계획법을 만든 수학자",
+    "about": "1950년대 초에 큰 문제를 작은 문제로 나누고 그 답을 다시 쓰는 동적 계획법을 만들었습니다. 1957년에 같은 이름의 책을 펴냈습니다.",
+    "link": "한 계단의 답을 바로 아래 두 계단의 답으로 구합니다.",
+    "sources": [
+      {
+        "title": "INFORMS 리처드 벨먼",
+        "url": "https://www.informs.org/Explore/History-of-O.R.-Excellence/Biographical-Profiles/Bellman-Richard-E"
+      },
+      {
+        "title": "세인트앤드루스대학교 수학사",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bellman/"
+      }
+    ]
+  },
+  {
+    "id": "bauer",
+    "name": "프리드리히 바우어",
+    "seal": "바우어",
+    "latin": "Friedrich L. Bauer",
+    "order": 1924,
+    "life": "1924~2015",
+    "country": "독일",
+    "role": "스택의 원리를 내놓은 컴퓨터 과학자",
+    "about": "동료 클라우스 자멜존과 함께 1955년에 스택으로 식을 계산하는 방법을 만들었습니다. 이 공로로 1988년 IEEE 컴퓨터 개척자상을 받았습니다.",
+    "link": "나중에 넣은 것이 먼저 나오는 스택을 접시 통으로 만나 봅니다.",
+    "sources": [
+      {
+        "title": "IEEE 컴퓨터 소사이어티",
+        "url": "https://history.computer.org/pioneers/bauer.html"
+      },
+      {
+        "title": "ACM 추모 글",
+        "url": "https://cacm.acm.org/blogcacm/the-life-of-a-computer-pioneer"
+      }
+    ]
+  },
+  {
+    "id": "kahng",
+    "name": "강대원",
+    "seal": "강대원",
+    "latin": "Dawon Kahng",
+    "order": 1931,
+    "life": "1931~1992",
+    "country": "대한민국 출신",
+    "role": "모스펫을 함께 발명한 공학자",
+    "about": "서울에서 태어나 미국 벨 연구소에서 일했습니다. 1959년에 마틴 아탈라와 모스펫을, 1967년에 사이먼 지와 플로팅 게이트를 발명했습니다. 2009년 미국 발명가 명예의 전당에 올랐습니다.",
+    "link": "전기를 흐르게 하거나 막는 모스펫처럼, 켜짐과 꺼짐만으로 수를 나타냅니다.",
+    "sources": [
+      {
+        "title": "SK하이닉스 뉴스룸",
+        "url": "https://news.skhynix.co.kr/semiconductor-popularization/"
+      }
+    ]
+  },
+  {
+    "id": "hamilton",
+    "name": "마거릿 해밀턴",
+    "seal": "해밀턴",
+    "latin": "Margaret Hamilton",
+    "order": 1936,
+    "life": "1936~",
+    "country": "미국",
+    "role": "아폴로 우주선의 소프트웨어를 이끈 컴퓨터 과학자",
+    "about": "엠아이티에서 아폴로 우주선의 비행 소프트웨어 개발을 이끌었습니다. 급한 일을 먼저 처리하고 위험을 먼저 알리는 설계에 힘썼으며, 2016년에 미국 대통령 자유 훈장을 받았습니다.",
+    "link": "컴퓨터가 바쁠 때 급한 일부터 고르는 방법을 우선순위 큐로 익힙니다.",
+    "sources": [
+      {
+        "title": "컴퓨터 역사 박물관",
+        "url": "https://computerhistory.org/profile/margaret-hamilton/"
+      },
+      {
+        "title": "MIT 뉴스",
+        "url": "https://news.mit.edu/2016/apollo-code-developer-margaret-hamilton-receives-presidential-medal-of-freedom-1117"
+      }
+    ]
+  },
+  {
+    "id": "knuth",
+    "name": "도널드 커누스",
+    "seal": "커누스",
+    "latin": "Donald Knuth",
+    "order": 1938,
+    "life": "1938~",
+    "country": "미국",
+    "role": "알고리즘 분석을 다진 컴퓨터 과학자",
+    "about": "1968년부터 『컴퓨터 프로그래밍의 예술』을 펴내며 알고리즘이 얼마나 빠른지 따지는 방법을 다듬었습니다. 1974년에 튜링상을 받았습니다.",
+    "link": "책을 정리하는 데 꼭 필요한 횟수를 세어 봅니다. 그가 쓴 책의 한 권은 정렬과 탐색을 다룹니다.",
+    "sources": [
+      {
+        "title": "ACM 튜링상 도널드 커누스",
+        "url": "https://amturing.acm.org/award_winners/knuth_1013846.cfm"
+      }
+    ]
+  },
+  {
+    "id": "chon",
+    "name": "전길남",
+    "seal": "전길남",
+    "latin": "Kilnam Chon",
+    "order": 1943,
+    "life": "1943~",
+    "country": "대한민국",
+    "role": "우리나라 인터넷의 길을 연 컴퓨터 과학자",
+    "about": "1982년 5월에 서울대학교와 구미의 한국전자기술연구소를 컴퓨터 통신망 SDN으로 이었습니다. 인터넷 명예의 전당은 SDN을 아시아의 첫 인터넷으로 소개합니다.",
+    "link": "이어진 사람들 사이로 소식이 퍼지는 차례를 연결망 위에서 따라갑니다.",
+    "sources": [
+      {
+        "title": "인터넷 명예의 전당",
+        "url": "https://www.internethalloffame.org/inductee/kilnam-chon/"
+      },
+      {
+        "title": "지디넷코리아 기사",
+        "url": "https://zdnet.co.kr/view/?no=20250904075155"
+      }
+    ]
+  },
+  {
+    "id": "choi-yejin",
+    "name": "최예진",
+    "seal": "최예진",
+    "latin": "Yejin Choi",
+    "order": 1977,
+    "life": "현재 활동 중",
+    "country": "대한민국 출신",
+    "role": "AI에게 상식을 가르치는 컴퓨터 과학자",
+    "about": "서울대학교를 졸업하고 코넬대학교에서 박사 학위를 받았으며, 스탠퍼드대학교에서 연구합니다. 상식을 이해하는 AI를 연구해 2022년 맥아더 펠로로 뽑혔습니다.",
+    "link": "AI가 자료에서 답을 정하는 방법을 직접 따라 해 보고, 왜 틀릴 수 있는지 생각합니다.",
+    "sources": [
+      {
+        "title": "스탠퍼드대학교",
+        "url": "https://cs.stanford.edu/people/yejin-choi"
+      },
+      {
+        "title": "맥아더 재단",
+        "url": "https://www.macfound.org/fellows/class-of-2022/yejin-choi"
+      }
+    ]
+  },
+  {
+    "id": "huh",
+    "name": "허준이",
+    "seal": "허준이",
+    "latin": "June Huh",
+    "order": 1983,
+    "life": "1983~",
+    "country": "대한민국 출신",
+    "role": "필즈상을 받은 수학자",
+    "about": "조합론의 어려운 문제를 기하학으로 풀어 2022년에 필즈상을 받았습니다. 그가 푼 리드 추측은 그래프를 색칠하는 방법의 수에 관한 문제입니다.",
+    "link": "이웃끼리 다른 색을 칠하는 그래프 색칠을 작은 지도에서 해 봅니다.",
+    "sources": [
+      {
+        "title": "고등과학원 HORIZON",
+        "url": "https://horizon.kias.re.kr/wp-content/uploads/2022/07/2207_2022년-필즈상-수상자-허준이.pdf"
+      },
+      {
+        "title": "사이언스타임즈",
+        "url": "https://www.sciencetimes.co.kr/news/필즈상-수상자-허준이-교수의-연구-어떻게-인류에-기/"
+      }
+    ]
+  }
+]
